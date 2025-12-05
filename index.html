@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Gratitude</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="w-full">
+      <nav
+        class="flex z-50 fixed top-0 justify-evenly items-center w-full h-30 tracking-wide bg-[#fcf7f1] font-ballinger-xlight uppercase text-[#4c5930] gap-8"
+      >
+        <div class="nav-left text-[15px]">
+          <ul class="flex gap-6 justify-center items-center">
+            <div class="relative dropdown">
+              <button class="ddBtn px-4 py-2 uppercase rounded">
+                Order now
+              </button>
+
+              <ul
+                class="ddMenu absolute left-0 mt-2 w-30 h-15 bg-white text-center flex-col justify-center items-center text-[14px] shadow-md rounded hidden"
+              >
+                <li class="px-2 py-3 hover:font-bold cursor-pointer">
+                  LARCHMONT
+                </li>
+                <li class="px-2 py-3 hover:font-bold cursor-pointer">VENICE</li>
+              </ul>
+            </div>
+            <li><a href="" class="hover:font-bold">menu</a></li>
+            <li><a href="" class="hover:font-bold">catering</a></li>
+            <div class="relative dropdown">
+              <button class="ddBtn px-4 py-2 uppercase rounded">
+                Locations
+              </button>
+
+              <ul
+                class="ddMenu absolute left-0 mt-2 w-30 h-15 bg-white text-center flex-col justify-center items-center text-[14px] shadow-md rounded hidden"
+              >
+                <li class="px-2 py-3 hover:font-bold cursor-pointer">
+                  LARCHMONT
+                </li>
+                <li class="px-2 py-3 hover:font-bold cursor-pointer">VENICE</li>
+              </ul>
+            </div>
+          </ul>
+        </div>
+        <div class="nav-center">
+          <img
+            src="img/Cafe_Gratitude_Logo_Inline_Green_312x.avif"
+            class="w-68 h-7"
+            alt="Cafe Gratitude Logo"
+          />
+        </div>
+        <div class="nav-right text-[15px]">
+          <ul class="flex gap-8 justify-center items-center">
+            <li><a href="" class="hover:font-bold">Reservation</a></li>
+            <li><a href="" class="hover:font-bold">Meal devlivery</a></li>
+            <li><a href="" class="hover:font-bold">about us</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div>
+        <div
+          class="offer text-center bg-[#e05433] w-full h-11 text-[#faf0e4] items-center flex justify-center font-ballinger-xlight font-bold text-[14px] uppercase tracking-wider"
+          style="margin-top: 124px"
+        >
+          <h1>
+            Free $15 when you spend $50 on Holiday Gift Cards | Start Gifting >
+          </h1>
+        </div>
+
+        <div class="hero w-full h-[580px]"></div>
+
+        <!-- moving banner -->
+        <div class="ticker-wrapper overflow-hidden w-full">
+          <div class="ticker-track flex whitespace-nowrap">
+            <img
+              src="img/move.jpg"
+              class="ticker-item h-18 flex-shrink-0"
+              alt="banner"
+            />
+            <img
+              src="img/move.jpg"
+              class="ticker-item h-18 flex-shrink-0"
+              alt="banner"
+            />
+          </div>
+        </div>
+
+        <div class="flex w-full items-center justify-center py-5 gap-10 px-10">
+          <!-- LEFT IMAGE -->
+          <div class="w-1/2 flex justify-center">
+            <img
+              src="img/home-image_800x.webp"
+              class="w-[620px] h-[800px] object-fill"
+              alt=""
+            />
+          </div>
+
+          <!-- RIGHT TEXT -->
+          <div class="w-1/2 max-w-[600px] flex flex-col gap-5">
+            <h1
+              class="uppercase font-brastika font-bold text-[1.5rem] tracking-widest text-[#4c5930]"
+            >
+              VEGAN RESTAURANT. LA BASED. PLANT POWERED.
+            </h1>
+
+            <p
+              class="font-ballinger-xlight text-[1.3rem] leading-8 text-[#687943]"
+            >
+              Welcome to our world where food is plentiful and gratitude is
+              abundant. Since 2004, Cafe Gratitude has been passionately
+              committed to creating a healthier, more vibrant world through
+              plant-based eating, wellness, community and connection. After all,
+              we are not just a vegan restaurant in Los Angeles, our purpose
+              extends far beyond. We are in the business of developing people,
+              and of all the successes we've found, we are most proud of the
+              lives that have been changed through our communities and culture.
+            </p>
+            <div class="flex flex-col gap-3 max-w-[600px]">
+              <a
+                href="#"
+                class="group uppercase font-brastika text-[1.4rem] font-bold text-[#4c5930] tracking-widest underline"
+              >
+                Make a Reservation
+                <span
+                  class="inline-block transition-transform duration-300 group-hover:translate-x-2"
+                  >→
+                </span>
+              </a>
+
+              <a
+                href=""
+                class="group uppercase font-brastika text-[1.4rem] font-bold text-[#4c5930] tracking-widest underline"
+              >
+                Explore our menues
+                <span
+                  class="inline-block transition-transform duration-300 group-hover:translate-x-2"
+                  >→</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- love -->
+        <div
+          class="love flex flex-col gap-6 justify-center items-center w-full h-40 p-10"
+          style="margin-top: 30px"
+        >
+          <h1
+            class="text-[1.5rem] font-ballinger-xlight tracking-wider text-[#4c5930]"
+          >
+            LOVE IS SERVED
+          </h1>
+          <h1
+            class="text-[3rem] font-brastika font-bold text-[#4c5930] tracking-[0.3rem]"
+          >
+            BREAKFAST BRUNCH LUNCH DINNER HAPPY HOUR
+          </h1>
+        </div>
+
+        <section>
+          <div
+            class="venice w-full h-[500px] bg-[#75815b] flex items-center gap-5 px-20"
+          >
+            <!-- LEFT IMAGE -->
+            <div class="left-img w-1/3 flex flex-col justify-center gap-5">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/Screenshot_2023-10-05_at_4.08_5_800x.png?v=1705208978"
+                class="h-[350px] object-contain"
+              />
+              <button
+                class="w-50 mt-8 border-2 border-[#faf0e4] rounded-full text-white tracking-[0.25em] flex items-center gap-3 hover:bg-[#faf0e4] hover:text-[#75815b] transition"
+                style="margin-left: 40px; padding: 5px 20px"
+              >
+                VENICE →
+              </button>
+            </div>
+
+            <!-- CENTER IMAGE -->
+            <div class="left-img w-1/3 flex flex-col justify-center gap-5">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/Untitled_design_49_800x.png?v=1706847097"
+                class="h-[350px] object-contain"
+              />
+              <button
+                class="w-55 mt-8 border-2 border-[#faf0e4] rounded-full text-white tracking-[0.25em] flex items-center gap-3 hover:bg-[#faf0e4] hover:text-[#75815b] transition"
+                style="margin-left: 40px; padding: 5px 20px"
+              >
+                LARCHMONT →
+              </button>
+            </div>
+
+            <!-- RIGHT EMPTY SPACE -->
+            <div class="right-img w-1/3"></div>
+          </div>
+        </section>
+
+        <!-- food section -->
+        <section>
+          <div class="flex w-full h-160">
+            <!-- LEFT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  FREE $15 CREDIT FOR EVERY $50 SPENT ON HOLIDAY GIFT CARDS
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Surprise your loved ones with the gift of organic, plant-based
+                  meals this holiday season– and while you're at it, gift
+                  yourself some Gratitude with a complimentary $15 credit.
+                </p>
+
+                <button
+                  class="mt-10 group underline text-[1.2rem] font-bold tracking-wider"
+                >
+                  START GIFTING
+                  <span
+                    class="inline-block transition-transform duration-300 font-bold group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="w-1/2 pr-10 flex">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-Web-Blurb-IMG---Holiday-Gift-Cards-251119_600x.jpg?v=1764305586"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- sec 2 -->
+          <div class="flex w-full h-160">
+            <!-- LEFT IMAGE -->
+            <div class="w-1/2 pl-20 flex" style="margin-left: 60px">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-WEB-IMG---Homepage-Blurb---We-The-Urban-Dinner-251022_8991f6e7-ff11-44d5-a49c-0d0eb3c1e4dc_600x.jpg?v=1761862571"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+
+            <!-- RIGHT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  CAFÉ GRATITUDE <br />
+                  X
+                  <br />
+                  WE THE URBAN
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Our latest menu collab with WE THE URBAN— a digital sanctuary
+                  for those seeking empowerment, self-discovery and resilience
+                  —has arrived at Café Gratitude!
+                </p>
+
+                <button
+                  class="mt-10 group underline text-[1.2rem] font-bold tracking-wider"
+                >
+                  VIEW THE MENU
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- sec3 -->
+          <div class="flex w-full h-160" style="padding: 0 40px">
+            <!-- LEFT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  <span class="font-bold"> I AM ENERGETIC:</span> THE $100 HAPPY
+                  HEALTHY MEAL
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Featuring our special Double Double Cheeseburger, a
+                  cold-pressed juice, a $20 gift card and more, this exclusive
+                  meal is only available for a limited time!
+                </p>
+
+                <button
+                  class="mt-10 group underline text-[1.2rem] font-bold tracking-wider"
+                >
+                  ORDER FROM LARCHMONT
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+
+                <button
+                  class="mt-10 underline group text-[1.2rem] font-bold tracking-wider"
+                >
+                  ORDER FROM VENICE
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="w-1/2 pr-20 flex">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-WEB-Blurb-IMG---I-Am-Energetic-251031_600x.jpg?v=1761950318"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- sec4 -->
+          <div class="flex w-full h-160">
+            <!-- LEFT IMAGE -->
+            <div class="w-1/2 pl-20 flex" style="margin-left: 60px">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-P-Thankful---Autumn-Salad-240930-04_9ac40c7d-8f9b-4ff3-9fd0-31ad69e76f0a_600x.jpg?v=1761862700"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+
+            <!-- RIGHT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  HELLO, FALL!
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Sweater weather calls for Fall flavors. The warm, nostalgic,
+                  spiced flavors of the season have arrived. We're excited to
+                  share some familiar (and brand new!) drinks, desserts and
+                  bowls with you.
+                </p>
+
+                <button
+                  class="mt-10 group underline text-[1.2rem] font-bold tracking-wider"
+                >
+                  VIEW THE MENU
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- sec5 -->
+          <div class="flex w-full h-160" style="padding: 0 40px">
+            <!-- LEFT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  MEDICAL MEDIUM DISHES, DELIVERED
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Now delivering outside of Los Angeles. Experience the
+                  restorative, life-changing dishes in the comfort of your own
+                  home when you order them through Mealogic.
+                </p>
+
+                <button
+                  class="mt-10 underline group text-[1.2rem] font-bold tracking-wider"
+                >
+                  LEARN MORE & ORDER
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="w-1/2 pr-20 flex">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-Mealogic---Webpage-Hero-IMG-250824_0eb0cd9d-c013-4f4a-9ef6-76b1e6674654_600x.jpg?v=1761862571"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- sec6 -->
+          <div class="flex w-full h-160">
+            <!-- LEFT IMAGE -->
+            <div class="w-1/2 flex" style="margin-left: 60px">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-Web-Home-Blurb-IMG---Medical-Medium-241007_600x.jpg?v=1728958186"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+
+            <!-- RIGHT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  CAFÉ GRATITUDE <br />X <br />
+                  MEDICAL MEDIUM
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Our new exclusive menu collab unlocks the untapped power of
+                  food, crafted around Medical Medium Anthony William's
+                  transformative insights.
+                </p>
+
+                <button
+                  class="mt-10 underline group text-[1.2rem] font-bold tracking-wider"
+                >
+                  VIEW MENU
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- sec7 -->
+          <div class="flex w-full h-160" style="padding: 0 40px">
+            <!-- LEFT TEXT -->
+            <div class="w-1/2 flex justify-center items-center py-20">
+              <div
+                class="w-[400px] text-center flex gap-8 flex-col items-center text-[#4c5930]"
+              >
+                <h1
+                  class="text-[1.7rem] font-ballinger-xlight leading-snug mb-6"
+                >
+                  WAKE UP WITH GRATITUDE
+                </h1>
+
+                <p class="text-lg leading-10">
+                  Our dishes are the perfect way to kickstart your day. Grab a
+                  latte and pastry to go or dine in and enjoy our sweet and
+                  savory selection of breakfast and brunch items.
+                </p>
+
+                <button
+                  class="mt-10 underline group text-[1.2rem] font-bold tracking-wider"
+                >
+                  MAKE A RESERVATION
+                  <span
+                    class="inline-block font-bold transition-transform duration-300 group-hover:translate-x-2"
+                    >→</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="w-1/2 pr-20 flex">
+              <img
+                src="https://cafegratitude.com/cdn/shop/files/CG-Web-Home-Blurb-IMG---Brunch-250822_600x.jpg?v=1755898883"
+                class="w-[630px] h-full object-cover"
+              />
+            </div>
+          </div>
+        </section>
+
+        <footer
+          class="w-full bg-[#75815b] text-[#fcf7f1] font-ballinger-xlight flex flex-col items-center justify-around py-16 min-h-[680px]"
+        >
+          <!-- Main Content -->
+          <div
+            class="flex w-full justify-between px-20 pt-10 h-full items-center flex-grow"
+          >
+            <!-- LEFT COLUMN -->
+            <div
+              class="w-1/3 flex flex-col items-center text-center gap-4 border-r border-[#fcf7f1] h-100 justify-center pt-12"
+            >
+              <h3 class="font-brastika font-bold tracking-[0.2em] text-base">
+                OUR PURPOSE
+              </h3>
+              <p
+                class="leading-8 tracking-widest font-bold text-[13px] font-ballinger-xlight uppercase max-w-[360px]"
+              >
+                AT CAFE GRATITUDE, WE AIM TO CREATE A HEALTHIER, MORE VIBRANT
+                WORLD BY INVITING MORE PEOPLE INTO THE SIMPLE PLEASURES OF
+                CLEAN, PLANT-BASED NUTRITION.
+              </p>
+              <div class="flex gap-6 text-base mt-2 text-[#babab9]">
+                <a href="#"
+                  ><i
+                    class="fab fa-facebook-f hover:text-white/80 transition"
+                  ></i
+                ></a>
+                <a href="#"
+                  ><i
+                    class="fab fa-instagram hover:text-white/80 transition"
+                  ></i
+                ></a>
+                <a href="#"
+                  ><i class="fab fa-tiktok hover:text-white/80 transition"></i
+                ></a>
+              </div>
+            </div>
+
+            <!-- CENTER COLUMN -->
+            <div
+              class="w-1/3 flex flex-col items-center text-center gap-4 px-4 border-r border-[#fcf7f1] h-100 justify-start pt-12"
+            >
+              <!-- Logo -->
+              <div class="mb-6">
+                <div
+                  class="flex items-center justify-center text-[#75815b] font-bold text-xs"
+                >
+                  <img
+                    src="https://cafegratitude.com/cdn/shop/files/Asset_1_84x.png?v=1614997196"
+                    alt="Cafe Gratitude Logo"
+                  />
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col gap-1 text-[13px] font-ballinger-xlight font-bold tracking-[0.15em] uppercase underline decoration-1 underline-offset-2"
+              >
+                <a href="#" class="hover:text-white/80 transition">About Us</a>
+                <a href="#" class="hover:text-white/80 transition"
+                  >Gift Cards</a
+                >
+                <a href="#" class="hover:text-white/80 transition">Journal</a>
+                <a href="#" class="hover:text-white/80 transition">Careers</a>
+                <a href="#" class="hover:text-white/80 transition"
+                  >Press & Media Inquiries</a
+                >
+                <a href="#" class="hover:text-white/80 transition"
+                  >Contact Us</a
+                >
+                <a href="#" class="hover:text-white/80 transition"
+                  >Allergy Information</a
+                >
+                <a href="#" class="hover:text-white/80 transition">Locations</a>
+                <a href="#" class="hover:text-white/80 transition">Loyalty</a>
+                <a href="#" class="hover:text-white/80 transition"
+                  >Accessibility</a
+                >
+                <a href="#" class="hover:text-white/80 transition"
+                  >Privacy Policy</a
+                >
+                <a href="#" class="hover:text-white/80 transition"
+                  >Terms of Service</a
+                >
+                <a href="#" class="hover:text-white/80 transition">Search</a>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div
+              class="w-1/3 flex flex-col items-center text-center gap-6 px-4 h-100 justify-center"
+            >
+              <h3
+                class="font-ballinger-xlight text-[13px] font-bold tracking-[0.2em] text-base"
+              >
+                JOIN OUR MAILING LIST
+              </h3>
+              <div class="w-full max-w-xs">
+                <input
+                  type="email"
+                  placeholder="ENTER YOUR EMAIL ADDRESS"
+                  class="w-full bg-transparent border border-[#fcf7f1] rounded-full text-center text-[10px] placeholder-[#fcf7f1] tracking-widest focus:outline-none focus:bg-[#fcf7f1]/10 transition"
+                  style="padding: 10px 0"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="copyright" style="padding-bottom: 70px">
+            <p class="font-ballinger-xlight font-bold tracking-widest">
+              Copyright © 2025
+              <span class="underline">Love Serve Remember, LLC. </span>All
+              Rights Reserved.
+            </p>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
